@@ -1,1 +1,1 @@
-console.log("This is a JavaSc
+console.log("This is a JavaScript");
