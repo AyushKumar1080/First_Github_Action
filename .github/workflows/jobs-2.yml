@@ -1,4 +1,4 @@
-name: Sequential and Parallel workflows
+name: Sequential Workflow After
 on: 
     workflow_run: 
         workflows: [Third Workflow]
