@@ -1,0 +1,12 @@
+name: Fourth Workflow  
+on: push
+jobs:
+  first-job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Hello Github Action
+        run: echo "Hello this is first workflow in Github action"
+      - name: Bye Github Action
+        run: echo "Bye this is first workflow in Github action"
+      - name: Fail Job for test
+        run: exit 1
